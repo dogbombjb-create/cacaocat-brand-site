@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CONCEPT | CACAOCAT - 究極の口どけを求めて</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .concept-hero {
+            height: 60vh;
+            background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('assets/concept_factory.png') center/cover;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+        }
+        
+        .sub-concept {
+            padding: 100px 50px;
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 80px;
+            align-items: center;
+        }
+
+        .sub-concept:nth-child(even) {
+            direction: rtl;
+        }
+
+        .sub-concept:nth-child(even) .text-content {
+            direction: ltr;
+        }
+
+        .sub-concept img {
+            width: 100%;
+            height: auto;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+
+        .text-content h3 {
+            font-family: var(--font-serif);
+            font-size: 2rem;
+            margin-bottom: 30px;
+        }
+
+        .concept-quote {
+            background-color: #111;
+            color: white;
+            padding: 120px 20px;
+            text-align: center;
+        }
+
+        .concept-quote p {
+            font-family: var(--font-serif);
+            font-size: 1.8rem;
+            max-width: 900px;
+            margin: 0 auto;
+            font-style: italic;
+        }
+
+        @media (max-width: 800px) {
+            .sub-concept {
+                grid-template-columns: 1fr;
+                gap: 40px;
+                padding: 60px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header id="main-header" class="scrolled">
+        <div class="logo">
+            <a href="index.html" style="text-decoration: none; color: inherit;">CACAOCAT</a>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="concept.html">CONCEPT</a></li>
+                <li><a href="products.html">PRODUCTS</a></li>
+                <li><a href="index.html#store">STORE</a></li>
+            </ul>
+        </nav>
+        <div class="header-icons">
+            <i class="fa-regular fa-user"></i>
+            <i class="fa-solid fa-cart-shopping"></i>
+            <i class="fa-solid fa-magnifying-glass"></i>
+        </div>
+    </header>
+
+    <section class="concept-hero">
+        <div class="hero-content">
+            <span class="section-label" style="color: white;">Our Philosophy</span>
+            <h1 style="font-family: var(--font-serif); font-size: 3.5rem;">究極の口どけを求めて</h1>
+        </div>
+    </section>
+
+    <section class="sub-concept">
+        <img src="assets/concept_materials.png" alt="Raw materials">
+        <div class="text-content">
+            <span class="section-label">01. Materials</span>
+            <h3>素材への、比類なきこだわり。</h3>
+            <p>
+                世界中から厳選された高品質なカカオ豆と、北海道の豊かな大地が育んだ新鮮なミルク。<br>
+                それらが一つに溶け合うとき、想像を超える魔法が生まれます。<br>
+                私たちは、最高の一口のために妥協を許しません。
+            </p>
+        </div>
+    </section>
+
+    <div class="concept-quote">
+        <p>"A moment of luxury, a lifetime of memories."</p>
+    </div>
+
+    <section class="sub-concept">
+        <img src="assets/concept_design.png" alt="Brand Design">
+        <div class="text-content">
+            <span class="section-label">02. Design</span>
+            <h3>自由と愛を、パッケージに。</h3>
+            <p>
+                猫の爪痕が描かれた印象的なパッケージデザイン。<br>
+                それは、美味しさを待ちきれない猫たちのわがままな衝動を表しています。<br>
+                自由で、気高くて、愛おしい。<br>
+                そんな猫のような存在でありたいと願っています。
+            </p>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <div class="footer-logo">CACAOCAT</div>
+                <p style="color: #666; font-size: 0.85rem;">
+                    Made with love in Hokkaido, Japan.<br>
+                    Crafting perfection for the ultimate chocolate experience.
+                </p>
+            </div>
+            <div class="footer-section">
+                <h4>SHOP</h4>
+                <ul>
+                    <li><a href="#">Online Store</a></li>
+                    <li><a href="#">Store Locator</a></li>
+                    <li><a href="#">Gifts</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>ABOUT</h4>
+                <ul>
+                    <li><a href="#">Our Story</a></li>
+                    <li><a href="#">Quality</a></li>
+                    <li><a href="#">Sustainability</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>FOLLOW US</h4>
+                <ul>
+                    <li><a href="#">Instagram</a></li>
+                    <li><a href="#">X (Twitter)</a></li>
+                    <li><a href="#">Facebook</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 CACAOCAT. All Rights Reserved.
+        </div>
+    </footer>
+
+    <script>
+        // Adjust header for transparency on Concept page if needed
+        const header = document.getElementById('main-header');
+        header.classList.add('scrolled'); // Concept page header stays visible
+    </script>
+</body>
+</html>

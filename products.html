@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PRODUCTS | CACAOCAT - 究極のチョコレートを求めて</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .products-hero {
+            height: 40vh;
+            background: linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.2)), url('assets/products_hero.png') center/cover;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .products-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 50px 100px;
+            display: grid;
+            grid-template-columns: 200px 1fr;
+            gap: 50px;
+        }
+
+        .side-filter h3 {
+            font-size: 0.9rem;
+            letter-spacing: 0.1em;
+            margin-bottom: 20px;
+            border-bottom: 1px solid #000;
+            padding-bottom: 10px;
+        }
+
+        .filter-group {
+            margin-bottom: 40px;
+        }
+
+        .filter-group ul {
+            list-style: none;
+        }
+
+        .filter-group ul li {
+            margin-bottom: 12px;
+        }
+
+        .filter-group ul li a {
+            text-decoration: none;
+            color: #666;
+            font-size: 0.85rem;
+            transition: color 0.3s;
+        }
+
+        .filter-group ul li a:hover, .filter-group ul li a.active {
+            color: #000;
+            font-weight: 700;
+        }
+
+        .products-list-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 40px;
+        }
+
+        .products-count {
+            font-size: 0.85rem;
+            color: #888;
+        }
+
+        .sort-dropdown {
+            border: none;
+            font-size: 0.85rem;
+            background: transparent;
+            cursor: pointer;
+            padding: 5px;
+            outline: none;
+        }
+
+        @media (max-width: 900px) {
+            .products-container {
+                grid-template-columns: 1fr;
+            }
+            .side-filter {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header id="main-header" class="scrolled">
+        <div class="logo">
+            <a href="index.html" style="text-decoration: none; color: inherit;">CACAOCAT</a>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="concept.html">CONCEPT</a></li>
+                <li><a href="products.html" class="active">PRODUCTS</a></li>
+                <li><a href="index.html#store">STORE</a></li>
+            </ul>
+        </nav>
+        <div class="header-icons">
+            <i class="fa-regular fa-user"></i>
+            <i class="fa-solid fa-cart-shopping"></i>
+            <i class="fa-solid fa-magnifying-glass"></i>
+        </div>
+    </header>
+
+    <section class="products-hero">
+        <div class="hero-content">
+            <h1 style="font-family: var(--font-serif); font-size: 3rem; letter-spacing: 0.1em;">Collection</h1>
+        </div>
+    </section>
+
+    <div class="products-container">
+        <aside class="side-filter">
+            <div class="filter-group">
+                <h3>CATEGORY</h3>
+                <ul>
+                    <li><a href="#" class="active">All Products</a></li>
+                    <li><a href="#">Bonbon Chocolate</a></li>
+                    <li><a href="#">Baked Sweets</a></li>
+                    <li><a href="#">Gift Sets</a></li>
+                </ul>
+            </div>
+            <div class="filter-group">
+                <h3>BRAND</h3>
+                <ul>
+                    <li><a href="#">CACAOCAT</a></li>
+                    <li><a href="#">Koneko no Koneko ne</a></li>
+                </ul>
+            </div>
+        </aside>
+
+        <main>
+            <div class="products-list-header">
+                <div class="products-count">Showing all 4 results</div>
+                <select class="sort-dropdown">
+                    <option>Sort by: Newest</option>
+                    <option>Price: Low to High</option>
+                    <option>Price: High to Low</option>
+                </select>
+            </div>
+
+            <div class="product-grid">
+                <!-- Product 1 -->
+                <a href="#" class="product-card">
+                    <div class="product-image">
+                        <img src="assets/pouch_noir.png" alt="CACAOCAT ポーチ 6個入り NOIR">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-name">CACAOCAT ポーチ 6個入り NOIR</div>
+                        <div class="product-price">¥1,298 (税込)</div>
+                    </div>
+                </a>
+
+                <!-- Product 2 -->
+                <a href="#" class="product-card">
+                    <div class="product-image">
+                        <img src="assets/pouch_favorite.png" alt="CACAOCAT ポーチ 6個入り FAVORITE">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-name">CACAOCAT ポーチ 6個入り FAVORITE</div>
+                        <div class="product-price">¥1,298 (税込)</div>
+                    </div>
+                </a>
+
+                <!-- Product 3 -->
+                <a href="#" class="product-card">
+                    <div class="product-image">
+                        <img src="assets/tin_favorite.png" alt="CACAOCAT缶 5個入り FAVORITE">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-name">CACAOCAT缶 5個入り FAVORITE</div>
+                        <div class="product-price">¥993 (税込)</div>
+                    </div>
+                </a>
+
+                <!-- Product 4 -->
+                <a href="#" class="product-card">
+                    <div class="product-image">
+                        <img src="assets/tin_8_favorite.png" alt="CACAOCAT缶 8個入り FAVORITE">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-name">CACAOCAT缶 8個入り FAVORITE</div>
+                        <div class="product-price">¥1,748 (税込)</div>
+                    </div>
+                </a>
+            </div>
+        </main>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <div class="footer-logo">CACAOCAT</div>
+                <p style="color: #666; font-size: 0.85rem;">
+                    Made with love in Hokkaido, Japan.<br>
+                    Crafting perfection for the ultimate chocolate experience.
+                </p>
+            </div>
+            <div class="footer-section">
+                <h4>SHOP</h4>
+                <ul>
+                    <li><a href="#">Online Store</a></li>
+                    <li><a href="#">Store Locator</a></li>
+                    <li><a href="#">Gifts</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>ABOUT</h4>
+                <ul>
+                    <li><a href="#">Our Story</a></li>
+                    <li><a href="#">Quality</a></li>
+                    <li><a href="#">Sustainability</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>FOLLOW US</h4>
+                <ul>
+                    <li><a href="#">Instagram</a></li>
+                    <li><a href="#">X (Twitter)</a></li>
+                    <li><a href="#">Facebook</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 CACAOCAT. All Rights Reserved.
+        </div>
+    </footer>
+</body>
+</html>
