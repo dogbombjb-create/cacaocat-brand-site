@@ -84,12 +84,26 @@
                 <li><a href="index.html#store">STORE</a></li>
             </ul>
         </nav>
+        <div class="menu-toggle" id="mobile-menu-open">
+            <i class="fa-solid fa-bars"></i>
+        </div>
         <div class="header-icons">
             <i class="fa-regular fa-user"></i>
             <i class="fa-solid fa-cart-shopping"></i>
             <i class="fa-solid fa-magnifying-glass"></i>
         </div>
     </header>
+
+    <div class="overlay" id="overlay"></div>
+    <div class="mobile-menu" id="mobile-menu">
+        <div class="mobile-menu-close" id="mobile-menu-close">
+            <i class="fa-solid fa-xmark"></i>
+        </div>
+        <a href="index.html">HOME</a>
+        <a href="concept.html">CONCEPT</a>
+        <a href="products.html">PRODUCTS</a>
+        <a href="index.html#store">STORE</a>
+    </div>
 
     <section class="concept-hero">
         <div class="hero-content">
@@ -169,9 +183,39 @@
     </footer>
 
     <script>
-        // Adjust header for transparency on Concept page if needed
+        // Adjust header for transparency on Concept page
         const header = document.getElementById('main-header');
-        header.classList.add('scrolled'); // Concept page header stays visible
+        header.classList.add('scrolled');
+
+        window.addEventListener('scroll', function() {
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+
+        // Mobile menu toggle
+        const menuOpen = document.getElementById('mobile-menu-open');
+        const menuClose = document.getElementById('mobile-menu-close');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const overlay = document.getElementById('overlay');
+
+        function toggleMenu() {
+            mobileMenu.classList.toggle('active');
+            overlay.classList.toggle('active');
+            document.body.style.overflow = mobileMenu.classList.contains('active') ? 'hidden' : '';
+        }
+
+        menuOpen.addEventListener('click', toggleMenu);
+        menuClose.addEventListener('click', toggleMenu);
+        overlay.addEventListener('click', toggleMenu);
+
+        // Close menu on link click
+        const menuLinks = mobileMenu.querySelectorAll('a');
+        menuLinks.forEach(link => {
+            link.addEventListener('click', toggleMenu);
+        });
     </script>
 </body>
 </html>
